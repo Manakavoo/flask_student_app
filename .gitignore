@@ -5,8 +5,6 @@ __pycache__/
 *$py.class
 
 # Environment variables
-.env
-.env.*
 
 *.pdf
 
@@ -24,7 +22,6 @@ migrations/
 *.log
 
 # VS Code
-.vscode/
 
 # Python virtual environments
 venv/
@@ -47,3 +44,5 @@ build/
 app/static/*.pdf
 
 setup.py
+config.bat
+node_modules
